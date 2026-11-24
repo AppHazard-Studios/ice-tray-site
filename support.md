@@ -22,10 +22,10 @@ First, open the **Ice Tray** shortcut in Shortcuts (tap **Add Apps** in Ice Tray
 off**, tap **›** after **Opened** and turn on **Automation**. Also check the app is in its "When" line.
 
 If it still doesn't work, set the shortcut up again: in Ice Tray, tap the gear, then **Set Up Shortcut Again**. Choose
-your app, turn on **Automation**, then tap **Add Shortcut**. When Shortcuts asks about the shortcut you already have,
-tap **Replace**.
+your app and turn on **Automation**. When Shortcuts asks about the shortcut you already have, tap **Replace**. Then add
+your other apps again with **Add Apps**: the new shortcut holds only the app you chose.
 
-Your apps and settings in Ice Tray stay as they are. Don't tap **Keep Both**: with two Ice Tray shortcuts, every app
+Ice Tray's list and settings stay as they are. Don't tap **Keep Both**: with two Ice Tray shortcuts, every app
 freezes twice.
 
 ## Restore Ice Tray Pro
