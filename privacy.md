@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-<p class="updated">Last updated: 23 November 2026</p>
+<p class="updated">Last updated: 30 November 2026</p>
 
 This Privacy Policy explains how AppHazard Studios ("we", "us" or "our") handles information when you use the Ice Tray
 app for iPhone (the "App") and this website (the "Site").
@@ -36,7 +36,7 @@ action can read (an App Group). It isn't sent to us, and we can't access it. It 
 
 - the apps you add to Ice Tray: each app's name, its bundle identifier (the ID every app has, such as
   com.apple.podcasts) and its icon;
-- your choices for those apps, such as which one is your free app and, with Ice Tray Pro, which ones are switched off;
+- your choices for those apps, such as which one is your free app and which ones you've switched off;
 - when you last chose to open each app, and how many times today you reached for it;
 - a record of when you reached for a frozen app and whether you opened it, kept for 8 weeks so the App can show you a
   summary of your week;
@@ -55,7 +55,8 @@ Some features of the App use Apple's services. When they do, Apple receives the 
   region. It includes no account, cookie or other identifier, although, as with any internet request, Apple can see
   the IP address it comes from. The icons are saved on your iPhone.
 - **Shortcuts.** The App works through a shortcut in Apple's Shortcuts app, which you add and control. The shortcut
-  runs on your iPhone and tells the App which app is being opened. That information stays on your iPhone.
+  runs on your iPhone and tells the App which app is being opened, with that app's icon. That information stays on
+  your iPhone.
 - **Purchases.** Ice Tray Pro is bought, restored and managed through the App Store, and Apple processes the payment.
   We don't receive your name, your payment details or your Apple Account. The App only learns whether you have Ice
   Tray Pro.

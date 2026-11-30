@@ -8,6 +8,8 @@ permalink: /support/
 
 ## Set up Ice Tray
 
+It takes less than 30 seconds.
+
 1. Open Ice Tray and follow its set-up. On **Add your first app**, tap **Choose Your App**: Shortcuts opens Ice
    Tray's shortcut.
 2. Tap **Set Up Shortcut**. Choose the app to freeze first, then tap **Next**.
@@ -21,12 +23,13 @@ To add more apps later, tap **Add Apps** in Ice Tray. Ice Tray needs iOS 27.2 or
 First, open the **Ice Tray** shortcut in Shortcuts (tap **Add Apps** in Ice Tray). If it says **Automation is turned
 off**, tap **›** after **Opened** and turn on **Automation**. Also check the app is in its "When" line.
 
-If it still doesn't work, set the shortcut up again: in Ice Tray, tap the gear, then **Set Up Shortcut Again**. Choose
-your app, turn on **Automation** and tap **Add Shortcut**. When Shortcuts asks about the shortcut you already have, tap
-**Replace**. Then add your other apps again with **Add Apps**: the new shortcut holds only the app you chose.
+If it still doesn't work, set the shortcut up again. Start in Shortcuts: touch and hold **Ice Tray** and tap
+**Delete**. Next, in Ice Tray, tap the gear, then **Set Up Shortcut Again**. Choose your app, turn on **Automation**
+and tap **Add Shortcut**. Last, add your other apps again with **Add Apps**: the new shortcut holds only
+the app you chose.
 
-Ice Tray's list and settings stay as they are. Don't tap **Keep Both**: with two Ice Tray shortcuts, every app
-freezes twice.
+Ice Tray's list and settings stay as they are. If Shortcuts says you already have a shortcut named "Ice Tray", tap
+**Cancel** and delete that one. **Replace** and **Keep Both** would each leave you with two, and both run.
 
 ## Restore Ice Tray Pro
 
