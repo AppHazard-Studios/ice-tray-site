@@ -23,13 +23,13 @@ To add more apps later, tap **Add Apps** in Ice Tray. Ice Tray needs iOS 27.2 or
 First, open the **Ice Tray** shortcut in Shortcuts (tap **Add Apps** in Ice Tray). If it says **Automation is turned
 off**, tap **›** after **Opened** and turn on **Automation**. Also check the app is in its "When" line.
 
-If it still doesn't work, set the shortcut up again. Start in Shortcuts: touch and hold **Ice Tray** and tap
-**Delete**. Next, in Ice Tray, tap the gear, then **Set Up Shortcut Again**. Choose your app, turn on **Automation**
-and tap **Add Shortcut**. Last, add your other apps again with **Add Apps**: the new shortcut holds only
-the app you chose.
+If it still doesn't work, set the shortcut up again. Start in Shortcuts: touch and hold the **Ice Tray** shortcut
+and tap **Delete**. Next, in Ice Tray, tap the gear, then **Set Up Shortcut Again**. Tap **Set Up Shortcut**, choose
+your app and tap **Next**. Turn on **Automation** and tap **Add Shortcut**. Last, add your other apps again with
+**Add Apps**: the new shortcut holds only the app you chose. Ice Tray's list and settings stay as they are.
 
-Ice Tray's list and settings stay as they are. If Shortcuts says you already have a shortcut named "Ice Tray", tap
-**Cancel** and delete that one. **Replace** and **Keep Both** would each leave you with two, and both run.
+If Shortcuts says you already have a shortcut named "Ice Tray", tap **Cancel**, delete that one, then tap **Set Up
+Shortcut Again** once more. **Replace** and **Keep Both** each leave you with two, and both run.
 
 ## Restore Ice Tray Pro
 

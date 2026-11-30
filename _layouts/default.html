@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title and page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <title>{% if page.head_title %}{{ page.head_title }}{% elsif page.title and page.title != site.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" type="image/png" href="{{ '/assets/favicon.png' | relative_url }}">
@@ -56,6 +56,10 @@
     .hero img { width: 136px; height: 136px; border-radius: 22.4%; box-shadow: 0 10px 30px rgba(20, 60, 100, .18); }
     .hero h1 { font-size: 40px; line-height: 1.1; max-width: 13em; margin: 28px auto 14px; text-wrap: balance; }
     .hero .lead { font-size: 20px; line-height: 1.45; color: var(--muted); max-width: 26em; margin: 0 auto; text-wrap: balance; }
+    .hero .lead + .lead { margin-top: 12px; }
+    .note { text-align: center; color: var(--muted); max-width: 26em; margin: 12px auto 0; text-wrap: pretty; }
+    .note p { margin: 0; }
+    .note .sign { margin-top: 6px; color: var(--text); font-weight: 600; }
     .store {
       display: inline-block; margin-top: 30px; padding: 13px 26px; border-radius: 999px;
       background: var(--button); color: var(--button-text); font-weight: 600; font-size: 17px; text-decoration: none;
