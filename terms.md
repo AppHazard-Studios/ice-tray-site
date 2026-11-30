@@ -6,7 +6,7 @@ permalink: /terms/
 
 # Terms of Use
 
-<p class="updated">Last updated: 23 November 2026</p>
+<p class="updated">Last updated: 30 November 2026</p>
 
 These Terms of Use ("Terms") are an agreement between you and AppHazard Studios ("we", "us" or "our"), an independent
 developer based in Australia. They apply to the Ice Tray app for iPhone (the "App"), including Ice Tray Pro. By
@@ -45,14 +45,15 @@ The App is free for 1 app. With Ice Tray Pro, you can freeze unlimited apps. Ice
 through the App Store as:
 
 - **Ice Tray Pro Monthly:** an auto-renewing subscription, US$0.99 a month;
-- **Ice Tray Pro Lifetime:** a one-time purchase, US$9.99.
+- **Ice Tray Pro Yearly:** an auto-renewing subscription, US$9.99 a year;
+- **Ice Tray Pro Lifetime:** a one-time purchase, US$19.99.
 
 Prices are shown in your local currency before you buy and may vary by country. There is no free trial.
 
-For Ice Tray Pro Monthly:
+For Ice Tray Pro Monthly and Ice Tray Pro Yearly:
 
 - Payment is charged to your Apple Account when you confirm the purchase.
-- The subscription renews automatically each month unless you cancel it at least 24 hours before the end of the
+- The subscription renews automatically each month or year unless you cancel it at least 24 hours before the end of the
   current period. Your Apple Account is charged for the renewal within the 24 hours before the period ends.
 - You can manage or cancel the subscription in the App (Settings, then Manage Subscription) or in your iPhone's
   Settings (your name, then Subscriptions). If you cancel, Ice Tray Pro stays on until the end of the period you've
@@ -61,7 +62,7 @@ For Ice Tray Pro Monthly:
 
 Ice Tray Pro Lifetime gives you Ice Tray Pro for as long as the App is available to your Apple Account.
 
-Both plans can be shared through Family Sharing, and can be restored on your devices with Restore Purchases. Apple
+All three plans can be shared through Family Sharing, and can be restored on your devices with Restore Purchases. Apple
 handles all payments and refunds under its own terms. To ask for a refund, go to
 [reportaproblem.apple.com](https://reportaproblem.apple.com).
 

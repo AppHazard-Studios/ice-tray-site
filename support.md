@@ -41,8 +41,8 @@ Purchases**. Use the Apple Account you bought it with. This also works for anyon
 In Ice Tray, tap the gear, then **Manage Subscription**. Or on your iPhone, go to **Settings**, tap your name, then
 **Subscriptions**, then **Ice Tray Pro**.
 
-Cancel at least 24 hours before your subscription renews. Ice Tray Pro stays on until the end of the month you've paid
-for. Ice Tray Pro Lifetime is a one-time purchase, so there's nothing to cancel.
+Cancel at least 24 hours before your subscription renews. Ice Tray Pro stays on until the end of the month or year
+you've paid for. Ice Tray Pro Lifetime is a one-time purchase, so there's nothing to cancel.
 
 Apple handles payments and refunds. To ask for a refund, go to [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
