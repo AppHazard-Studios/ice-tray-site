@@ -3,7 +3,7 @@
 title: Ice Tray
 description: Freeze the apps you doomscroll. Ice Tray for iPhone, by AppHazard Studios.
 # The App Store link for the front page's button. Empty shows "Coming soon to the App Store".
-# Once the app record exists, paste its link here (https://apps.apple.com/app/id<number>), commit and push.
+# On release day, paste https://apps.apple.com/app/id6838632752 here, commit and push.
 app_store_url: ""
 url: https://apphazard-studios.github.io
 baseurl: /ice-tray-site

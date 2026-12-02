@@ -16,11 +16,28 @@ It takes less than 30 seconds.
 3. Turn on **Automation**, then tap **Add Shortcut**. Shortcuts turns off a shared automation until you switch it on.
 4. Open that app from your Home Screen. It's frozen until you melt it.
 
-To add more apps later, tap **Add Apps** in Ice Tray. Ice Tray needs iOS 27.2 or later.
+Ice Tray needs iOS 27.2 or later.
+
+## Add or remove apps
+
+To add an app, tap **Add Apps** in Ice Tray to open the shortcut (the first time, tap **Open Shortcut**). Tap **+** in
+the "When" line and pick the app. It shows up in Ice Tray the first time you open it.
+
+To remove an app, swipe left on it in Ice Tray and tap **Remove**. Then, in the shortcut, tap the app in the "When"
+line and tap **Clear**. Until you do, it comes back the next time you open it.
+
+Keep the shortcut's name as **Ice Tray**: that's how Ice Tray finds it.
+
+## Good to know
+
+- **Free is 1 app at a time.** Each app in Ice Tray has a switch. Switch another on, and the freeze moves to it. With
+  Ice Tray Pro, you can freeze as many as you like.
+- **After you open an app, it stays unfrozen for 2 minutes**, so you can come back to it without breathing again.
 
 ## If an app doesn't freeze
 
-First, open the **Ice Tray** shortcut in Shortcuts (tap **Add Apps** in Ice Tray). If it says **Automation is turned
+Check it's switched on in Ice Tray, and that you didn't choose **Open** for it in the last 2 minutes. Then open the
+**Ice Tray** shortcut in Shortcuts (tap **Add Apps** in Ice Tray). If it says **Automation is turned
 off**, tap **›** after **Opened** and turn on **Automation**. Also check the app is in its "When" line.
 
 If it still doesn't work, set the shortcut up again. Start in Shortcuts: touch and hold the **Ice Tray** shortcut

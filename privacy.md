@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-<p class="updated">Last updated: 30 November 2026</p>
+<p class="updated">Last updated: 2 December 2026</p>
 
 This Privacy Policy explains how AppHazard Studios ("we", "us" or "our") handles information when you use the Ice Tray
 app for iPhone (the "App") and this website (the "Site").
@@ -38,9 +38,10 @@ action can read (an App Group). It isn't sent to us, and we can't access it. It 
   com.apple.podcasts) and its icon;
 - your choices for those apps, such as which one is your free app and which ones you've switched off;
 - when you last chose to open each app, and how many times today you reached for it;
-- a record of when you reached for a frozen app and whether you opened it, kept for 8 weeks so the App can show you a
-  summary of your week;
-- your settings, how far you've got through set-up, and whether you have Ice Tray Pro.
+- for each day, how many times you reached for a frozen app and how many times you opened one (totals only, with no
+  times or app names), kept for 8 weeks so the App can show you a summary of your week;
+- your settings, how far you've got through set-up, and which apps have been frozen for the first time;
+- whether you have Ice Tray Pro, and, for a subscription, when it renews or ends.
 
 Like other app data, this information may be included in your iPhone's backups. Deleting the App deletes it from your
 iPhone.
@@ -54,8 +55,8 @@ Some features of the App use Apple's services. When they do, Apple receives the 
   that app's icon. Each request sends only the app's bundle identifier (or, for some apps, its name) and your iPhone's
   region. It includes no account, cookie or other identifier, although, as with any internet request, Apple can see
   the IP address it comes from. The icons are saved on your iPhone.
-- **Shortcuts.** The App works through a shortcut in Apple's Shortcuts app, which you add and control. The shortcut
-  runs on your iPhone and tells the App which app is being opened, with that app's icon. That information stays on
+- **Shortcuts.** The App works through a shortcut in Apple's Shortcuts app, which you add and control. During set-up,
+  the App opens the shortcut from an iCloud link, which Shortcuts downloads from Apple. The shortcut runs on your iPhone and tells the App which app is being opened, with that app's icon. That information stays on
   your iPhone.
 - **Purchases.** Ice Tray Pro is bought, restored and managed through the App Store, and Apple processes the payment.
   We don't receive your name, your payment details or your Apple Account. The App only learns whether you have Ice
@@ -80,8 +81,8 @@ be outside your country.
 
 ## How long we keep information
 
-Information on your device stays there until you delete the App, except the record of your reaches, which the App
-keeps for 8 weeks. We keep emails for as long as we need them to help you, and we'll delete them if you ask.
+Information on your device stays there until you delete the App. Daily totals of your reaches older than 8 weeks are
+deleted the next time the App records a reach. We keep emails for as long as we need them to help you, and we'll delete them if you ask.
 
 ## Security
 

@@ -7,7 +7,7 @@ kind: home
 ---
 
 <section class="hero">
-  <img src="{{ '/assets/thaw-icon.png' | relative_url }}" alt="Ice Tray's icon: an ice cube in a blue tray">
+  <img src="{{ '/assets/icon.png' | relative_url }}" alt="Ice Tray's icon: an ice cube in a little puddle, on blue">
   <h1>Freeze apps. Breathe to&nbsp;open.</h1>
   <p class="lead">Ice Tray takes the power back from the apps built to keep you doomscrolling, and gives it to&nbsp;you.</p>
   <p class="lead">Tap a frozen app and its icon appears inside an ice cube. Melt it with 2&nbsp;slow breaths, and the choice is&nbsp;yours.</p>
@@ -16,7 +16,7 @@ kind: home
 {%- else %}
   <span class="store soon">Coming soon to the App Store</span>
 {%- endif %}
-  <p class="meta">For iPhone. Free for 1 app.</p>
+  <p class="meta">For iPhone, with iOS&nbsp;27.2 or later. Free for 1&nbsp;app.</p>
 </section>
 
 <section class="note">
