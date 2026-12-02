@@ -58,47 +58,41 @@
     .summary { background: var(--bg); border-radius: 14px; padding: 14px 18px; margin: 18px 0 8px; }
     .summary p { margin: 6px 0; }
 
-    /* Front page: the App Store page's order. Name, subtitle, screenshots, then why. */
-    .hero { text-align: center; padding: 32px 0 4px; }
-    .hero .app-icon { width: 120px; height: 120px; border-radius: 22.4%; box-shadow: 0 10px 30px rgba(20, 60, 100, .18); }
-    .hero h1 { font-size: 40px; line-height: 1.1; max-width: 12em; margin: 22px auto 8px; text-wrap: balance; }
-    .hero .subtitle { font-size: 21px; line-height: 1.35; color: var(--muted); margin: 0; }
+    /* Front page: laid out like the App Store's product header. Icon beside the name, then the frames, then the
+       story. Everything starts on the same left edge. */
+    .hero { display: flex; align-items: center; gap: 24px; padding: 28px 0 0; }
+    .hero .app-icon {
+      flex: none; width: 128px; height: 128px; border-radius: 22.4%;
+      box-shadow: 0 8px 24px rgba(20, 60, 100, .18);
+    }
+    .hero h1 { font-size: 34px; line-height: 1.12; margin: 0; text-wrap: balance; }
+    .hero .subtitle { font-size: 19px; line-height: 1.35; color: var(--muted); margin: 4px 0 0; }
     .store {
-      display: inline-block; margin-top: 24px; padding: 13px 26px; border-radius: 999px;
-      background: var(--button); color: var(--button-text); font-weight: 600; font-size: 17px; text-decoration: none;
+      display: inline-block; margin-top: 14px; padding: 9px 20px; border-radius: 999px;
+      background: var(--button); color: var(--button-text); font-weight: 600; font-size: 15px; text-decoration: none;
+      white-space: nowrap;
     }
     /* Not a link until app_store_url is set: it reads as a status, not a button. */
     .store.soon { background: transparent; color: var(--muted); border: 1.5px solid var(--line); cursor: default; }
-    .hero .meta { color: var(--muted); font-size: 15px; margin: 12px 0 0; }
+    .meta { color: var(--muted); font-size: 14px; margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
 
-    /* The six App Store frames, full width, swiped like the App Store. All six fit on a wide screen. */
-    .shots { width: 100vw; margin: 32px 0 0 calc(50% - 50vw); }
+    /* The six App Store frames, inside the page's width. Swipe for the rest. */
+    .shots { margin: 20px 0 0; }
     .shots ol {
-      list-style: none; margin: 0; padding: 4px 20px 14px; display: flex; gap: 14px;
-      overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; justify-content: safe center;
-      scrollbar-width: thin;
+      list-style: none; margin: 0; padding: 2px 0 12px; display: flex; gap: 12px;
+      overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin;
     }
     .shots li { flex: 0 0 auto; margin: 0; scroll-snap-align: start; }
     .shots img {
-      display: block; width: 210px; height: auto; border-radius: 18px;
-      box-shadow: 0 0 0 1px rgba(20, 60, 100, .08), 0 6px 18px rgba(20, 60, 100, .12);
+      display: block; width: 186px; height: auto; border-radius: 16px;
+      box-shadow: 0 0 0 1px rgba(20, 60, 100, .08);
     }
 
-    .thesis {
-      font: 600 22px/1.35 ui-rounded, "SF Pro Rounded", -apple-system, sans-serif; text-align: center;
-      max-width: 22em; margin: 36px auto 0; text-wrap: balance;
-    }
-    .points {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 32px; max-width: 34em; margin: 22px auto 0;
-      text-align: center; color: var(--muted); font-size: 16px; line-height: 1.45;
-    }
-    .points p { margin: 0; text-wrap: balance; }
-    .points b { display: block; color: var(--text); font-size: 17px; }
-
-    .note { text-align: center; color: var(--muted); max-width: 26em; margin: 40px auto 0; text-wrap: pretty; }
-    .note p { margin: 0; }
-    .note .sign { margin-top: 6px; color: var(--text); font-weight: 600; }
-    .contact { text-align: center; color: var(--muted); font-size: 16px; margin: 28px 0 0; }
+    .story { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .story h2 { font-size: 20px; margin: 0 0 8px; }
+    .story p { margin: 0 0 12px; max-width: 36em; }
+    .story .sign { color: var(--muted); font-weight: 600; margin: 0; }
+    .contact { color: var(--muted); font-size: 15px; margin: 28px 0 0; }
 
     /* Support: questions in grouped lists, each one opens on its own. */
     body.support h1 { margin: 8px 0 2px; }
@@ -132,21 +126,20 @@
     @media (prefers-reduced-motion: reduce) { .list summary::after { transition: none; } }
 
     footer.site { color: var(--muted); font-size: 14px; padding-top: 28px; padding-bottom: 44px; }
-    body.home footer.site { text-align: center; }
 
     @media (max-width: 600px) {
       body { font-size: 16.5px; }
       .wrap { padding: 0 16px; }
       article { padding: 6px 18px 20px; border-radius: 18px; }
       h1 { font-size: 28px; }
-      .hero { padding-top: 24px; }
-      .hero .app-icon { width: 104px; height: 104px; }
-      .hero h1 { font-size: 32px; }
-      .hero .subtitle { font-size: 19px; }
-      .shots ol { padding-left: 16px; padding-right: 16px; scroll-padding: 0 16px; gap: 12px; scrollbar-width: none; }
-      .shots img { width: 190px; border-radius: 16px; }
-      .points { grid-template-columns: 1fr; gap: 16px; }
-      .thesis { font-size: 20px; margin-top: 30px; }
+      .hero { gap: 16px; padding-top: 16px; align-items: flex-start; }
+      .hero .app-icon { width: 96px; height: 96px; }
+      .hero h1 { font-size: 24px; }
+      .hero .subtitle { font-size: 16.5px; }
+      .store { margin-top: 10px; padding: 7px 14px; font-size: 14px; }
+      .shots { margin-left: -16px; margin-right: -16px; }
+      .shots ol { padding-left: 16px; padding-right: 16px; scroll-padding: 0 16px; scrollbar-width: none; }
+      .shots img { width: 152px; border-radius: 14px; }
     }
   </style>
 </head>

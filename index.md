@@ -7,16 +7,18 @@ kind: home
 ---
 
 <section class="hero">
-  <img class="app-icon" src="{{ '/assets/icon.png' | relative_url }}" alt="Ice Tray's icon: an ice cube in a little puddle, on blue" width="120" height="120">
-  <h1>Ice Tray: Stop&nbsp;Doomscrolling</h1>
-  <p class="subtitle">Freeze apps. Breathe to&nbsp;open.</p>
+  <img class="app-icon" src="{{ '/assets/icon.png' | relative_url }}" alt="Ice Tray's icon: an ice cube in a little puddle, on blue" width="128" height="128">
+  <div class="hero-text">
+    <h1>Ice Tray: Stop&nbsp;Doomscrolling</h1>
+    <p class="subtitle">Freeze apps. Breathe to&nbsp;open.</p>
 {%- if site.app_store_url and site.app_store_url != "" %}
-  <a class="store" href="{{ site.app_store_url }}">Download on the App Store</a>
+    <a class="store" href="{{ site.app_store_url }}">Download on the App Store</a>
 {%- else %}
-  <span class="store soon">Coming soon to the App Store</span>
+    <span class="store soon">Coming soon to the App Store</span>
 {%- endif %}
-  <p class="meta">Free for 1&nbsp;app. For iPhone, with iOS&nbsp;27.2 or&nbsp;later.</p>
+  </div>
 </section>
+<p class="meta">Free for 1&nbsp;app · iPhone, iOS&nbsp;27.2 or&nbsp;later</p>
 
 <section class="shots" aria-label="Screenshots">
   <ol>
@@ -29,17 +31,10 @@ kind: home
   </ol>
 </section>
 
-<p class="thesis">Ice Tray takes the power back from the apps built to keep you doomscrolling, and gives it to&nbsp;you.</p>
-
-<section class="points">
-  <p><b>Never locks you out.</b> You just slow down and decide&nbsp;first.</p>
-  <p><b>Backed by research.</b> A short pause cut how often chosen apps were opened by 57% (PNAS,&nbsp;2023).</p>
-  <p><b>No charts, no scores.</b> Just one sentence on how your week&nbsp;went.</p>
-  <p><b>Private.</b> No account, no tracking, no data&nbsp;collected.</p>
-</section>
-
-<section class="note">
-  <p>I kept turning off app blockers. Screen time limits were worse: “Ignore Limit” was right there, and I’d tap it without thinking. So I made a pause you’d want to&nbsp;take.</p>
+<section class="story">
+  <h2>Why I made it</h2>
+  <p>I kept turning off app blockers. When I needed an app, I’d switch the block off, then forget to switch it back on. Screen time limits were worse: “Ignore Limit” was right there, and I’d tap it without thinking.</p>
+  <p>So I built Ice Tray on what the research says helps: a short pause that gives you a real moment to ask, do I actually want to open this? And I made that pause something you look forward to.</p>
   <p class="sign">– Mike</p>
 </section>
 
