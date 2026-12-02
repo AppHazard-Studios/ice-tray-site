@@ -20,7 +20,7 @@ dark, no scripts, no cookies, no analytics) and the icons in `assets/`. `icon.pn
 in the app repo, v9 since 1 Dec 2026); `favicon.png` (64 px) and `apple-touch-icon.png` (180 px) are scaled from it. If
 the app icon changes, copy it again. `shots/` holds the six App Store frames (the app repo's
 `docs/appstore/final-v3/iphone-6.9`, scaled to 552 px wide); if the App Store set changes, copy them again. The front page's App Store button reads `app_store_url` in `_config.yml`: empty
-shows "Coming soon to the App Store"; paste https://apps.apple.com/app/id6838632752 there on release day.
+shows "Coming soon to the App Store"; the GitHub Action `.github/workflows/app-store-link.yml` does that by itself: every hour it asks Apple's public lookup whether app 6838632752 is live, and once it is, it sets the link, commits and rebuilds the site. Until then it makes an empty commit every 45 quiet days, because GitHub stops hourly checks after 60 days without commits.
 
 Voice: the front page follows the App Store page (name, subtitle, the six frames, then three reasons and Mike's
 note). Support is short answers in drop-down lists, so people open only the one they need; it's plain HTML, so

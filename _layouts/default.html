@@ -74,7 +74,17 @@
     }
     /* Not a link until app_store_url is set: it reads as a status, not a button. */
     .store.soon { background: transparent; color: var(--muted); border: 1.5px solid var(--line); cursor: default; }
-    .meta { color: var(--muted); font-size: 14px; margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+    .meta {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px;
+      color: var(--muted); font-size: 14px; margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--line);
+    }
+    /* The app is made and tested for both of iPhone Duo's screens. Our own pill, not an Apple badge. */
+    .badge {
+      display: inline-flex; align-items: center; gap: 7px; padding: 4px 12px 4px 10px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--card); color: var(--text); font-weight: 600; font-size: 13px;
+      white-space: nowrap;
+    }
+    .badge svg { fill: none; stroke: currentColor; stroke-width: 1.5; }
 
     /* The six App Store frames, inside the page's width. Swipe for the rest. */
     .shots { margin: 20px 0 0; }

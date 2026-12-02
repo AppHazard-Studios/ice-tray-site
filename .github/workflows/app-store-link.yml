@@ -1,0 +1,59 @@
+# Switches the front page's "Coming soon to the App Store" to the real link once Ice Tray is live.
+# Every hour it asks Apple's public lookup whether app 6838632752 is on the App Store (it answers with no results
+# until release). Once it is, it sets app_store_url in _config.yml, commits, and asks GitHub Pages to rebuild.
+# After that it does nothing. Run it by hand from the Actions tab with "Run workflow".
+name: App Store link
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Link the button once Ice Tray is on the App Store
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if grep -q '^app_store_url: "https' _config.yml; then
+            echo "The link is already set. Nothing to do."
+            exit 0
+          fi
+
+          count=$(curl -fsS --max-time 20 "https://itunes.apple.com/lookup?id=6838632752&country=us" | jq '.resultCount' || echo "error")
+          if [ "$count" = "error" ]; then
+            echo "Apple's lookup didn't answer. Trying again next hour."
+            exit 0
+          fi
+
+          if [ "$count" = "0" ]; then
+            echo "Ice Tray isn't on the App Store yet."
+            # GitHub turns off hourly checks in a repository with no commits for 60 days.
+            # Before then, an empty commit keeps this check running until release.
+            last=$(git log -1 --format=%ct)
+            if [ $(( $(date +%s) - last )) -gt $(( 45 * 86400 )) ]; then
+              git commit --allow-empty -m "Keep the App Store check running"
+              git push
+            fi
+            exit 0
+          fi
+
+          sed -i 's#^app_store_url: ""#app_store_url: "https://apps.apple.com/app/id6838632752"#' _config.yml
+          grep -q '^app_store_url: "https' _config.yml
+          git commit -am "Site: Ice Tray is on the App Store, so the front page's button links to it"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages will build from the push."
+          echo "Done: the button now links to the App Store."

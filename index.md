@@ -18,7 +18,10 @@ kind: home
 {%- endif %}
   </div>
 </section>
-<p class="meta">Free for 1&nbsp;app · iPhone, iOS&nbsp;27.2 or&nbsp;later</p>
+<div class="meta">
+  <span>Free for 1&nbsp;app · iPhone, iOS&nbsp;27.2 or&nbsp;later</span>
+  <span class="badge"><svg viewBox="0 0 22 16" width="22" height="16" aria-hidden="true"><rect x="1" y="1.5" width="9.2" height="13" rx="2.2"/><rect x="11.8" y="1.5" width="9.2" height="13" rx="2.2"/></svg>Built for iPhone&nbsp;Duo</span>
+</div>
 
 <section class="shots" aria-label="Screenshots">
   <ol>
