@@ -31,6 +31,8 @@ kind: home
   </ol>
 </section>
 
+<p class="thesis">Ice Tray takes the power back from the apps built to keep you doomscrolling, and gives it to&nbsp;you.</p>
+
 <section class="story">
   <h2>Why I made it</h2>
   <p>I kept turning off app blockers. When I needed an app, I’d switch the block off, then forget to switch it back on. Screen time limits were worse: “Ignore Limit” was right there, and I’d tap it without thinking.</p>

@@ -83,11 +83,23 @@
       overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin;
     }
     .shots li { flex: 0 0 auto; margin: 0; scroll-snap-align: start; }
+    @media (min-width: 601px) {
+      .shots ol {
+        padding-right: 48px;
+        -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
+        mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
+      }
+    }
     .shots img {
       display: block; width: 186px; height: auto; border-radius: 16px;
       box-shadow: 0 0 0 1px rgba(20, 60, 100, .08);
     }
 
+    /* The description's opening line, as the App Store page puts it right under the frames. */
+    .thesis {
+      font: 600 24px/1.3 ui-rounded, "SF Pro Rounded", -apple-system, sans-serif; letter-spacing: -0.01em;
+      max-width: 24em; margin: 20px 0 0; text-wrap: balance;
+    }
     .story { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
     .story h2 { font-size: 20px; margin: 0 0 8px; }
     .story p { margin: 0 0 12px; max-width: 36em; }
@@ -140,6 +152,7 @@
       .shots { margin-left: -16px; margin-right: -16px; }
       .shots ol { padding-left: 16px; padding-right: 16px; scroll-padding: 0 16px; scrollbar-width: none; }
       .shots img { width: 152px; border-radius: 14px; }
+      .thesis { font-size: 20px; margin-top: 16px; }
     }
   </style>
 </head>
