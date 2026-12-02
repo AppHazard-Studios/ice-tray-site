@@ -29,18 +29,24 @@ kind: home
   </ol>
 </section>
 
+<p class="thesis">Ice Tray takes the power back from the apps built to keep you doomscrolling, and gives it to&nbsp;you.</p>
+
 <section class="points">
   <div>
-    <h2>Never locks you out</h2>
-    <p>Blocks get turned off. Ice Tray just slows you down, so you decide&nbsp;first.</p>
+    <h2>Why not just block apps?</h2>
+    <p>Blocks and strict screen time limits stop you even when you need an app, so people end up turning them off. Ice Tray never locks you out. You just slow down and decide&nbsp;first.</p>
   </div>
   <div>
-    <h2>No charts, no scores</h2>
-    <p>Home tells you, in one sentence, how your week&nbsp;went.</p>
+    <h2>Does a pause help?</h2>
+    <p>A 2023 study of 280 people (PNAS) found that a short pause before chosen apps cut how often they were opened by 57%. The same research found the chance to say no mattered most. That’s the choice Ice Tray gives&nbsp;you.</p>
+  </div>
+  <div>
+    <h2>What it leaves out</h2>
+    <p>No charts, no scores, no reports. Home just tells you, in one sentence, how your week&nbsp;went.</p>
   </div>
   <div>
     <h2>Private</h2>
-    <p>No account, no tracking, no data collected. Your apps and your week stay on your&nbsp;iPhone.</p>
+    <p>No account, no tracking, no data collected. No server, no analytics, and no access to Screen&nbsp;Time.</p>
   </div>
 </section>
 

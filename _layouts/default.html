@@ -84,7 +84,11 @@
       box-shadow: 0 0 0 1px rgba(20, 60, 100, .08), 0 6px 18px rgba(20, 60, 100, .12);
     }
 
-    .points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 28px 0 0; }
+    .thesis {
+      font: 600 22px/1.35 ui-rounded, "SF Pro Rounded", -apple-system, sans-serif; text-align: center;
+      max-width: 22em; margin: 36px auto 0; text-wrap: balance;
+    }
+    .points { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 22px 0 0; }
     .points div { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; }
     .points h2 { font-size: 17px; line-height: 1.3; margin: 0 0 4px; }
     .points p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.5; }
@@ -140,6 +144,7 @@
       .shots ol { padding-left: 16px; padding-right: 16px; scroll-padding: 0 16px; gap: 12px; scrollbar-width: none; }
       .shots img { width: 190px; border-radius: 16px; }
       .points { grid-template-columns: 1fr; }
+      .thesis { font-size: 20px; margin-top: 30px; }
     }
   </style>
 </head>
